@@ -1,0 +1,110 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/sons.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/sounds/clic.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://assets/sounds/bip.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://assets/sounds/porte.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://assets/sounds/pas.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://assets/sounds/reussite.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://assets/sounds/echec.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://assets/sounds/ding.ogg" id="8"]
+[ext_resource type="AudioStream" path="res://assets/sounds/argent.ogg" id="9"]
+[ext_resource type="AudioStream" path="res://assets/sounds/poubelle.ogg" id="10"]
+[ext_resource type="AudioStream" path="res://assets/sounds/choc.ogg" id="11"]
+[ext_resource type="AudioStream" path="res://assets/sounds/splash.ogg" id="12"]
+[ext_resource type="AudioStream" path="res://assets/sounds/tir.ogg" id="13"]
+[ext_resource type="AudioStream" path="res://assets/sounds/saut.ogg" id="14"]
+[ext_resource type="AudioStream" path="res://assets/sounds/alarme.ogg" id="15"]
+[ext_resource type="AudioStream" path="res://assets/sounds/sirene.ogg" id="16"]
+[ext_resource type="AudioStream" path="res://assets/music/ville.ogg" id="17"]
+[ext_resource type="AudioStream" path="res://assets/music/poursuite.ogg" id="18"]
+
+[node name="Son" type="Node"]
+script = ExtResource("1")
+
+[node name="Effets" type="Node" parent="."]
+
+[node name="clic" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("2")
+volume_db = -4.0
+max_polyphony = 3
+
+[node name="bip" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("3")
+volume_db = -16.0
+max_polyphony = 3
+
+[node name="porte" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("4")
+volume_db = -4.0
+max_polyphony = 3
+
+[node name="pas" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("5")
+volume_db = -2.0
+max_polyphony = 3
+
+[node name="reussite" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("6")
+volume_db = -4.0
+max_polyphony = 3
+
+[node name="echec" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("7")
+volume_db = -4.0
+max_polyphony = 3
+
+[node name="ding" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("8")
+volume_db = -2.0
+max_polyphony = 3
+
+[node name="argent" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("9")
+volume_db = -2.0
+max_polyphony = 3
+
+[node name="poubelle" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("10")
+volume_db = -6.0
+max_polyphony = 3
+
+[node name="choc" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("11")
+volume_db = 0.0
+max_polyphony = 3
+
+[node name="splash" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("12")
+volume_db = -2.0
+max_polyphony = 3
+
+[node name="tir" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("13")
+volume_db = -8.0
+max_polyphony = 3
+
+[node name="saut" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("14")
+volume_db = -8.0
+max_polyphony = 3
+
+[node name="alarme" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("15")
+volume_db = -6.0
+max_polyphony = 3
+
+[node name="sirene" type="AudioStreamPlayer" parent="Effets"]
+stream = ExtResource("16")
+volume_db = -10.0
+max_polyphony = 3
+
+[node name="Musiques" type="Node" parent="."]
+
+[node name="Ville" type="AudioStreamPlayer" parent="Musiques"]
+stream = ExtResource("17")
+volume_db = -12.0
+
+[node name="Poursuite" type="AudioStreamPlayer" parent="Musiques"]
+stream = ExtResource("18")
+volume_db = -12.0
