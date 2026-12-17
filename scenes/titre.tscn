@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://dw8pivj4cifbp"]
+
+[ext_resource type="Script" uid="uid://ekr32o1o2oga" path="res://scripts/menu.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cmhpyrcaujiun" path="res://scenes/lieux/decor_rue.tscn" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://c7wu58r5xvcwb" path="res://assets/sprites/bob_frames.tres" id="3"]
+[ext_resource type="SpriteFrames" uid="uid://cml3kpg3kvvm3" path="res://assets/sprites/booby_frames.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://c3rrn0d8i68ey" path="res://assets/sprites/sac.png" id="5"]
+
+[node name="Titre" type="Node2D" unique_id=919782907]
+script = ExtResource("1")
+
+[node name="Decor" parent="." unique_id=1290569983 instance=ExtResource("2")]
+
+[node name="Voile" type="ColorRect" parent="." unique_id=796607563]
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+color = Color(0.122, 0.161, 0.216, 0.45)
+
+[node name="Bob" type="AnimatedSprite2D" parent="." unique_id=1269249267]
+position = Vector2(250, 450)
+scale = Vector2(11, 11)
+sprite_frames = ExtResource("3")
+animation = &"marche_bas"
+autoplay = "marche_bas"
+frame_progress = 0.8403106
+
+[node name="Booby" type="AnimatedSprite2D" parent="." unique_id=1335283525]
+position = Vector2(1030, 450)
+scale = Vector2(11, 11)
+sprite_frames = ExtResource("4")
+animation = &"marche_bas"
+autoplay = "marche_bas"
+
+[node name="Sac" type="Sprite2D" parent="." unique_id=1363106360]
+position = Vector2(1150, 560)
+scale = Vector2(4, 4)
+texture = ExtResource("5")
+
+[node name="Interface" type="Control" parent="." unique_id=785495124]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+
+[node name="Nom" type="Label" parent="Interface" unique_id=1682437514]
+layout_mode = 0
+offset_top = 170.0
+offset_right = 1280.0
+offset_bottom = 300.0
+theme_override_colors/font_color = Color(1, 0.788, 0.235, 1)
+theme_override_colors/font_outline_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_constants/outline_size = 22
+theme_override_font_sizes/font_size = 110
+text = "PolisyVolera"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Jouer" type="Button" parent="Interface" unique_id=1983908394]
+layout_mode = 0
+offset_left = 490.0
+offset_top = 380.0
+offset_right = 790.0
+offset_bottom = 470.0
+theme_override_font_sizes/font_size = 34
+text = "Hilalao"
+
+[node name="Quitter" type="Button" parent="Interface" unique_id=78716921]
+layout_mode = 0
+offset_left = 490.0
+offset_top = 490.0
+offset_right = 790.0
+offset_bottom = 580.0
+theme_override_font_sizes/font_size = 34
+text = "Hiala"
+
+[node name="Aide" type="Label" parent="Interface" unique_id=897508120]
+layout_mode = 0
+offset_top = 640.0
+offset_right = 1280.0
+offset_bottom = 680.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 28
+text = "Fleche / ZQSD : mihetsika   ·   E : miteny   ·   Souris : minijeux"
+horizontal_alignment = 1
+vertical_alignment = 1
