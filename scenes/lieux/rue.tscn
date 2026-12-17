@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://c8ih1sngrwyu7"]
+
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cmhpyrcaujiun" path="res://scenes/lieux/decor_rue.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://fgb0qul7oxu3" path="res://assets/sprites/voiture_police.png" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/objets/gyrophare.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/objets/sortie.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/personnages/policier.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/personnages/joueur.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(60, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(60, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(1280, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(1280, 280)
+
+[node name="Rue" type="Node2D" unique_id=155290368]
+script = ExtResource("1")
+titre = "La rue de la ville"
+son_arrivee = "sirene"
+dialogue_arrivee = "police_rue"
+minijeu_nom = "rue"
+minijeu_scene = "res://scenes/minijeux/bataille_eau.tscn"
+minijeu_auto = true
+dialogue_victoire = "fin_rue"
+
+[node name="Decor" parent="." unique_id=1406456665 instance=ExtResource("2")]
+
+[node name="Murs" type="StaticBody2D" parent="." unique_id=46596967]
+
+[node name="Mur0" type="CollisionShape2D" parent="Murs" unique_id=1055143936]
+position = Vector2(-30, 360)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Mur1" type="CollisionShape2D" parent="Murs" unique_id=1265193103]
+position = Vector2(1310, 360)
+shape = SubResource("RectangleShape2D_2")
+
+[node name="Mur2" type="CollisionShape2D" parent="Murs" unique_id=840522529]
+position = Vector2(640, 750)
+shape = SubResource("RectangleShape2D_3")
+
+[node name="Mur3" type="CollisionShape2D" parent="Murs" unique_id=1301185953]
+position = Vector2(640, 140)
+shape = SubResource("RectangleShape2D_4")
+
+[node name="Voiture0" type="Sprite2D" parent="." unique_id=146125374]
+position = Vector2(1040, 330)
+scale = Vector2(5, 5)
+texture = ExtResource("3")
+
+[node name="Gyrophare0" parent="." unique_id=1214733985 instance=ExtResource("4")]
+position = Vector2(1040, 260)
+
+[node name="Voiture1" type="Sprite2D" parent="." unique_id=870445979]
+position = Vector2(1060, 600)
+scale = Vector2(5, 5)
+texture = ExtResource("3")
+
+[node name="Gyrophare1" parent="." unique_id=1575454746 instance=ExtResource("4")]
+position = Vector2(1060, 530)
+
+[node name="Sortie" parent="." unique_id=589845452 instance=ExtResource("5")]
+position = Vector2(1215, 460)
+destination = "res://scenes/lieux/ruelles.tscn"
+libelle = "Ruelles"
+drapeau_requis = "minijeu_rue_reussi"
+message_bloque = "La police bloque le passage !"
+
+[node name="Polices" type="Node2D" parent="." unique_id=143244667]
+
+[node name="Policier0" parent="Polices" unique_id=412410819 instance=ExtResource("6")]
+position = Vector2(880, 420)
+
+[node name="Policier1" parent="Polices" unique_id=1587478872 instance=ExtResource("6")]
+position = Vector2(960, 500)
+
+[node name="Policier2" parent="Polices" unique_id=79045967 instance=ExtResource("6")]
+position = Vector2(870, 570)
+
+[node name="Joueur" parent="." unique_id=1971223537 instance=ExtResource("7")]
+position = Vector2(260, 460)
+
+[node name="Hud" parent="." unique_id=655681966 instance=ExtResource("8")]
