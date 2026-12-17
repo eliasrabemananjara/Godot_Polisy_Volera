@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/lieux/decor_cachette.tscn" id="2"]
+[ext_resource type="Resource" path="res://assets/sprites/bob_frames.tres" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="4"]
+
+[node name="Cachette" type="Node2D"]
+script = ExtResource("1")
+titre = "La cachette"
+dialogue_arrivee = "fin_cachette"
+scene_apres_arrivee = "res://scenes/fin.tscn"
+
+[node name="Decor" parent="." instance=ExtResource("2")]
+
+[node name="Bob" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("3")
+animation = &"repos_bas"
+autoplay = "repos_bas"
+position = Vector2(640, 420)
+scale = Vector2(7, 7)
+
+[node name="Hud" parent="." instance=ExtResource("4")]
