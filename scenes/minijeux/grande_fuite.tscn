@@ -10,7 +10,7 @@
 [ext_resource type="SpriteFrames" uid="uid://djhb1d1xedhpr" path="res://assets/sprites/police_frames.tres" id="8"]
 [ext_resource type="SpriteFrames" uid="uid://c7wu58r5xvcwb" path="res://assets/sprites/bob_frames.tres" id="9"]
 [ext_resource type="PackedScene" path="res://scenes/ui/barre_minijeu.tscn" id="10"]
-[ext_resource type="PackedScene" path="res://scenes/ui/consigne.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://cspb0x1y6c2iq" path="res://scenes/ui/consigne.tscn" id="11"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1"]
 atlas = ExtResource("7")
@@ -80,4 +80,4 @@ autoplay = "repos_droite"
 
 [node name="Consigne" parent="." unique_id=29448323 instance=ExtResource("11")]
 titre = "Fitsoahana"
-texte = "Mikross rery i Bob: kitiho ny espace na ny direction haut mampitsambikina anlery"
+texte = "Mila mikross i Bob: kitiho ny espace na ny direction haut mampitsambikina anlery"

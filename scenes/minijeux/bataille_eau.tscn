@@ -1,34 +1,34 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cvith16td0pbe"]
 
-[ext_resource type="Script" path="res://scripts/minijeu_eau.gd" id="1"]
-[ext_resource type="PackedScene" path="res://scenes/lieux/decor_rue.tscn" id="2"]
-[ext_resource type="Resource" path="res://assets/sprites/bob_frames.tres" id="3"]
-[ext_resource type="Texture2D" path="res://assets/sprites/pistolet.png" id="4"]
+[ext_resource type="Script" uid="uid://bg8t223dh1j0m" path="res://scripts/minijeu_eau.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cmhpyrcaujiun" path="res://scenes/lieux/decor_rue.tscn" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://c7wu58r5xvcwb" path="res://assets/sprites/bob_frames.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dwd16l05qdb7l" path="res://assets/sprites/pistolet.png" id="4"]
 [ext_resource type="PackedScene" path="res://scenes/ui/barre_minijeu.tscn" id="5"]
-[ext_resource type="PackedScene" path="res://scenes/ui/consigne.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://cspb0x1y6c2iq" path="res://scenes/ui/consigne.tscn" id="6"]
 
-[node name="BatailleEau" type="Node2D"]
+[node name="BatailleEau" type="Node2D" unique_id=370389430]
 script = ExtResource("1")
 nom_minijeu = "rue"
 
-[node name="Decor" parent="." instance=ExtResource("2")]
+[node name="Decor" parent="." unique_id=1049862903 instance=ExtResource("2")]
 
-[node name="Bob" type="AnimatedSprite2D" parent="."]
+[node name="Bob" type="AnimatedSprite2D" parent="." unique_id=2110908392]
+position = Vector2(130, 450)
+scale = Vector2(5, 5)
 sprite_frames = ExtResource("3")
 animation = &"repos_droite"
 autoplay = "repos_droite"
-position = Vector2(130, 450)
-scale = Vector2(5, 5)
 
-[node name="Pistolet" type="Sprite2D" parent="."]
-texture = ExtResource("4")
+[node name="Pistolet" type="Sprite2D" parent="." unique_id=382263741]
 position = Vector2(188, 472)
 scale = Vector2(3, 3)
+texture = ExtResource("4")
 
-[node name="Policiers" type="Node2D" parent="."]
+[node name="Policiers" type="Node2D" parent="." unique_id=603634036]
 
-[node name="Infos" parent="." instance=ExtResource("5")]
+[node name="Infos" parent="." unique_id=357799889 instance=ExtResource("5")]
 
-[node name="Consigne" parent="." instance=ExtResource("6")]
+[node name="Consigne" parent="." unique_id=1076777354 instance=ExtResource("6")]
 titre = "Bataille d'eau"
-texte = "Clique sur les policiers pour les arroser avant qu'ils n'arrivent à Bob !"
+texte = "Tifiro le police alohany alohan hahatongavany eo am Bob!"
