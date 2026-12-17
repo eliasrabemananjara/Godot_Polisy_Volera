@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://3wrbg7qhxf3e"]
+
+[ext_resource type="Script" uid="uid://bcji60m8v5a6b" path="res://scripts/pnj.gd" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://cml3kpg3kvvm3" path="res://assets/sprites/booby_frames.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://dx8uiy3raaqtd" path="res://assets/sprites/ui_bouton.png" id="3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 40.0
+
+[node name="Pnj" type="Area2D" unique_id=265863270]
+script = ExtResource("1")
+
+[node name="Forme" type="CollisionShape2D" parent="." unique_id=1146087764]
+shape = SubResource("CircleShape2D_1")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1774599336]
+scale = Vector2(5, 5)
+sprite_frames = ExtResource("2")
+animation = &"repos_bas"
+autoplay = "repos_bas"
+
+[node name="Nom" type="Label" parent="." unique_id=2013377256]
+offset_left = -80.0
+offset_top = -80.0
+offset_right = 80.0
+offset_bottom = -50.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 24
+text = "Booby"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Invite" type="Node2D" parent="." unique_id=1483374766]
+
+[node name="Fond" type="NinePatchRect" parent="Invite" unique_id=1526623466]
+offset_left = -24.0
+offset_top = -122.0
+offset_right = 24.0
+offset_bottom = -74.0
+texture = ExtResource("3")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Touche" type="Label" parent="Invite" unique_id=548754011]
+offset_left = -24.0
+offset_top = -122.0
+offset_right = 24.0
+offset_bottom = -74.0
+theme_override_colors/font_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_font_sizes/font_size = 28
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
