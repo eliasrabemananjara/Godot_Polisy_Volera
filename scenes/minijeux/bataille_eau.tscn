@@ -30,5 +30,5 @@ texture = ExtResource("4")
 [node name="Infos" parent="." unique_id=357799889 instance=ExtResource("5")]
 
 [node name="Consigne" parent="." unique_id=1076777354 instance=ExtResource("6")]
-titre = "Bataille d'eau"
+titre = "Tifitifitra maivana"
 texte = "Tifiro le police alohany alohan hahatongavany eo am Bob!"

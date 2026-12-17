@@ -118,7 +118,7 @@ position = Vector2(394, 620)
 [node name="Infos" parent="." unique_id=1879341166 instance=ExtResource("10")]
 
 [node name="Consigne" parent="." unique_id=1673282444 instance=ExtResource("11")]
-titre = "Remplis le sac"
+titre = "Fenoy ny sakosy"
 texte = "Le vola atao amle sakosy de ny
 taratasy tsy izy arina am poubelle!
 "
