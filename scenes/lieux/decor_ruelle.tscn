@@ -1,0 +1,245 @@
+[gd_scene format=3]
+
+[ext_resource type="Resource" path="res://assets/tiles/ville.tres" id="1"]
+[ext_resource type="Texture2D" path="res://assets/tiles/ville.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/halo.png" id="3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1"]
+atlas = ExtResource("2")
+region = Rect2(208, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2"]
+atlas = ExtResource("2")
+region = Rect2(208, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3"]
+atlas = ExtResource("2")
+region = Rect2(208, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4"]
+atlas = ExtResource("2")
+region = Rect2(208, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5"]
+atlas = ExtResource("2")
+region = Rect2(208, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6"]
+atlas = ExtResource("2")
+region = Rect2(208, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7"]
+atlas = ExtResource("2")
+region = Rect2(48, 96, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8"]
+atlas = ExtResource("2")
+region = Rect2(48, 96, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_9"]
+atlas = ExtResource("2")
+region = Rect2(48, 96, 16, 32)
+
+[node name="DecorRuelle" type="Node2D"]
+
+[node name="Ciel" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Bande0" type="ColorRect" parent="Ciel"]
+offset_left = 0
+offset_top = 0
+offset_right = 1280
+offset_bottom = 150
+color = Color(0.239, 0.227, 0.420, 1.0)
+mouse_filter = 2
+
+[node name="Bande1" type="ColorRect" parent="Ciel"]
+offset_left = 0
+offset_top = 150
+offset_right = 1280
+offset_bottom = 270
+color = Color(0.549, 0.310, 0.490, 1.0)
+mouse_filter = 2
+
+[node name="Bande2" type="ColorRect" parent="Ciel"]
+offset_left = 0
+offset_top = 270
+offset_right = 1280
+offset_bottom = 370
+color = Color(0.878, 0.439, 0.353, 1.0)
+mouse_filter = 2
+
+[node name="Bande3" type="ColorRect" parent="Ciel"]
+offset_left = 0
+offset_top = 370
+offset_right = 1280
+offset_bottom = 580
+color = Color(1.000, 0.698, 0.361, 1.0)
+mouse_filter = 2
+
+[node name="Nuage0" type="ColorRect" parent="Ciel"]
+offset_left = 180
+offset_top = 90
+offset_right = 330
+offset_bottom = 114
+color = Color(1.000, 0.965, 0.878, 0.35)
+mouse_filter = 2
+
+[node name="NuageB0" type="ColorRect" parent="Ciel"]
+offset_left = 210
+offset_top = 74
+offset_right = 290
+offset_bottom = 90
+color = Color(1.000, 0.965, 0.878, 0.35)
+mouse_filter = 2
+
+[node name="Nuage1" type="ColorRect" parent="Ciel"]
+offset_left = 700
+offset_top = 160
+offset_right = 850
+offset_bottom = 184
+color = Color(1.000, 0.965, 0.878, 0.35)
+mouse_filter = 2
+
+[node name="NuageB1" type="ColorRect" parent="Ciel"]
+offset_left = 730
+offset_top = 144
+offset_right = 810
+offset_bottom = 160
+color = Color(1.000, 0.965, 0.878, 0.35)
+mouse_filter = 2
+
+[node name="Nuage2" type="ColorRect" parent="Ciel"]
+offset_left = 1040
+offset_top = 60
+offset_right = 1190
+offset_bottom = 84
+color = Color(1.000, 0.965, 0.878, 0.35)
+mouse_filter = 2
+
+[node name="NuageB2" type="ColorRect" parent="Ciel"]
+offset_left = 1070
+offset_top = 44
+offset_right = 1150
+offset_bottom = 60
+color = Color(1.000, 0.965, 0.878, 0.35)
+mouse_filter = 2
+
+[node name="Facades" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Batiments" type="TileMapLayer" parent="Facades"]
+scale = Vector2(4, 4)
+tile_set = ExtResource("1")
+tile_map_data = PackedByteArray(0, 0, 5, 0, 3, 0, 0, 0, 17, 0, 4, 0, 0, 0, 6, 0, 3, 0, 0, 0, 18, 0, 4, 0, 0, 0, 7, 0, 3, 0, 0, 0, 18, 0, 4, 0, 0, 0, 8, 0, 3, 0, 0, 0, 19, 0, 4, 0, 0, 0, 0, 0, 4, 0, 0, 0, 17, 0, 0, 0, 0, 0, 1, 0, 4, 0, 0, 0, 18, 0, 0, 0, 0, 0, 2, 0, 4, 0, 0, 0, 18, 0, 0, 0, 0, 0, 3, 0, 4, 0, 0, 0, 18, 0, 0, 0, 0, 0, 4, 0, 4, 0, 0, 0, 19, 0, 0, 0, 0, 0, 5, 0, 4, 0, 0, 0, 17, 0, 5, 0, 0, 0, 6, 0, 4, 0, 0, 0, 18, 0, 5, 0, 0, 0, 7, 0, 4, 0, 0, 0, 18, 0, 5, 0, 0, 0, 8, 0, 4, 0, 0, 0, 19, 0, 5, 0, 0, 0, 16, 0, 4, 0, 0, 0, 17, 0, 4, 0, 0, 0, 17, 0, 4, 0, 0, 0, 18, 0, 4, 0, 0, 0, 18, 0, 4, 0, 0, 0, 18, 0, 4, 0, 0, 0, 19, 0, 4, 0, 0, 0, 19, 0, 4, 0, 0, 0, 0, 0, 5, 0, 0, 0, 17, 0, 1, 0, 0, 0, 1, 0, 5, 0, 0, 0, 18, 0, 1, 0, 0, 0, 2, 0, 5, 0, 0, 0, 18, 0, 1, 0, 0, 0, 3, 0, 5, 0, 0, 0, 18, 0, 1, 0, 0, 0, 4, 0, 5, 0, 0, 0, 19, 0, 1, 0, 0, 0, 5, 0, 5, 0, 0, 0, 17, 0, 6, 0, 0, 0, 6, 0, 5, 0, 0, 0, 18, 0, 6, 0, 0, 0, 7, 0, 5, 0, 0, 0, 18, 0, 6, 0, 0, 0, 8, 0, 5, 0, 0, 0, 19, 0, 6, 0, 0, 0, 10, 0, 5, 0, 0, 0, 17, 0, 0, 0, 0, 0, 11, 0, 5, 0, 0, 0, 18, 0, 0, 0, 0, 0, 12, 0, 5, 0, 0, 0, 18, 0, 0, 0, 0, 0, 13, 0, 5, 0, 0, 0, 18, 0, 0, 0, 0, 0, 14, 0, 5, 0, 0, 0, 18, 0, 0, 0, 0, 0, 15, 0, 5, 0, 0, 0, 19, 0, 0, 0, 0, 0, 16, 0, 5, 0, 0, 0, 17, 0, 5, 0, 0, 0, 17, 0, 5, 0, 0, 0, 18, 0, 5, 0, 0, 0, 18, 0, 5, 0, 0, 0, 18, 0, 5, 0, 0, 0, 19, 0, 5, 0, 0, 0, 19, 0, 5, 0, 0, 0, 0, 0, 6, 0, 0, 0, 17, 0, 2, 0, 0, 0, 1, 0, 6, 0, 0, 0, 18, 0, 2, 0, 0, 0, 2, 0, 6, 0, 0, 0, 18, 0, 2, 0, 0, 0, 3, 0, 6, 0, 0, 0, 18, 0, 2, 0, 0, 0, 4, 0, 6, 0, 0, 0, 19, 0, 2, 0, 0, 0, 5, 0, 6, 0, 0, 0, 17, 0, 6, 0, 0, 0, 6, 0, 6, 0, 0, 0, 18, 0, 6, 0, 0, 0, 7, 0, 6, 0, 0, 0, 18, 0, 6, 0, 0, 0, 8, 0, 6, 0, 0, 0, 19, 0, 6, 0, 0, 0, 10, 0, 6, 0, 0, 0, 17, 0, 1, 0, 0, 0, 11, 0, 6, 0, 0, 0, 18, 0, 1, 0, 0, 0, 12, 0, 6, 0, 0, 0, 18, 0, 1, 0, 0, 0, 13, 0, 6, 0, 0, 0, 18, 0, 1, 0, 0, 0, 14, 0, 6, 0, 0, 0, 18, 0, 1, 0, 0, 0, 15, 0, 6, 0, 0, 0, 19, 0, 1, 0, 0, 0, 16, 0, 6, 0, 0, 0, 17, 0, 6, 0, 0, 0, 17, 0, 6, 0, 0, 0, 18, 0, 6, 0, 0, 0, 18, 0, 6, 0, 0, 0, 18, 0, 6, 0, 0, 0, 19, 0, 6, 0, 0, 0, 19, 0, 6, 0, 0, 0, 0, 0, 7, 0, 0, 0, 17, 0, 2, 0, 0, 0, 1, 0, 7, 0, 0, 0, 18, 0, 2, 0, 0, 0, 2, 0, 7, 0, 0, 0, 18, 0, 2, 0, 0, 0, 3, 0, 7, 0, 0, 0, 18, 0, 2, 0, 0, 0, 4, 0, 7, 0, 0, 0, 19, 0, 2, 0, 0, 0, 5, 0, 7, 0, 0, 0, 17, 0, 6, 0, 0, 0, 6, 0, 7, 0, 0, 0, 18, 0, 6, 0, 0, 0, 7, 0, 7, 0, 0, 0, 18, 0, 6, 0, 0, 0, 8, 0, 7, 0, 0, 0, 19, 0, 6, 0, 0, 0, 10, 0, 7, 0, 0, 0, 17, 0, 2, 0, 0, 0, 11, 0, 7, 0, 0, 0, 18, 0, 2, 0, 0, 0, 12, 0, 7, 0, 0, 0, 18, 0, 2, 0, 0, 0, 13, 0, 7, 0, 0, 0, 18, 0, 2, 0, 0, 0, 14, 0, 7, 0, 0, 0, 18, 0, 2, 0, 0, 0, 15, 0, 7, 0, 0, 0, 19, 0, 2, 0, 0, 0, 16, 0, 7, 0, 0, 0, 17, 0, 6, 0, 0, 0, 17, 0, 7, 0, 0, 0, 18, 0, 6, 0, 0, 0, 18, 0, 7, 0, 0, 0, 18, 0, 6, 0, 0, 0, 19, 0, 7, 0, 0, 0, 19, 0, 6, 0, 0, 0, 0, 0, 8, 0, 0, 0, 17, 0, 3, 0, 0, 0, 1, 0, 8, 0, 0, 0, 18, 0, 3, 0, 0, 0, 2, 0, 8, 0, 0, 0, 18, 0, 3, 0, 0, 0, 3, 0, 8, 0, 0, 0, 18, 0, 3, 0, 0, 0, 4, 0, 8, 0, 0, 0, 19, 0, 3, 0, 0, 0, 5, 0, 8, 0, 0, 0, 17, 0, 7, 0, 0, 0, 6, 0, 8, 0, 0, 0, 18, 0, 7, 0, 0, 0, 7, 0, 8, 0, 0, 0, 18, 0, 7, 0, 0, 0, 8, 0, 8, 0, 0, 0, 19, 0, 7, 0, 0, 0, 10, 0, 8, 0, 0, 0, 17, 0, 3, 0, 0, 0, 11, 0, 8, 0, 0, 0, 18, 0, 3, 0, 0, 0, 12, 0, 8, 0, 0, 0, 18, 0, 3, 0, 0, 0, 13, 0, 8, 0, 0, 0, 18, 0, 3, 0, 0, 0, 14, 0, 8, 0, 0, 0, 18, 0, 3, 0, 0, 0, 15, 0, 8, 0, 0, 0, 19, 0, 3, 0, 0, 0, 16, 0, 8, 0, 0, 0, 17, 0, 7, 0, 0, 0, 17, 0, 8, 0, 0, 0, 18, 0, 7, 0, 0, 0, 18, 0, 8, 0, 0, 0, 18, 0, 7, 0, 0, 0, 19, 0, 8, 0, 0, 0, 19, 0, 7, 0, 0, 0)
+
+[node name="Fenetre0" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_1")
+position = Vector2(96, 420)
+scale = Vector2(4, 4)
+
+[node name="Fenetre1" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_2")
+position = Vector2(230, 420)
+scale = Vector2(4, 4)
+
+[node name="Fenetre2" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_3")
+position = Vector2(440, 360)
+scale = Vector2(4, 4)
+
+[node name="Fenetre3" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_4")
+position = Vector2(720, 460)
+scale = Vector2(4, 4)
+
+[node name="Fenetre4" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_5")
+position = Vector2(900, 460)
+scale = Vector2(4, 4)
+
+[node name="Fenetre5" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_6")
+position = Vector2(1150, 420)
+scale = Vector2(4, 4)
+
+[node name="Lampadaire0" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_7")
+position = Vector2(40, 512)
+scale = Vector2(4, 4)
+
+[node name="Halo0" type="Sprite2D" parent="Facades"]
+texture = ExtResource("3")
+position = Vector2(40, 480)
+scale = Vector2(6, 6)
+
+[node name="Lampadaire1" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_8")
+position = Vector2(620, 512)
+scale = Vector2(4, 4)
+
+[node name="Halo1" type="Sprite2D" parent="Facades"]
+texture = ExtResource("3")
+position = Vector2(620, 480)
+scale = Vector2(6, 6)
+
+[node name="Lampadaire2" type="Sprite2D" parent="Facades"]
+texture = SubResource("AtlasTexture_9")
+position = Vector2(1000, 512)
+scale = Vector2(4, 4)
+
+[node name="Halo2" type="Sprite2D" parent="Facades"]
+texture = ExtResource("3")
+position = Vector2(1000, 480)
+scale = Vector2(6, 6)
+
+[node name="Ombre" type="ColorRect" parent="Facades"]
+offset_left = 0
+offset_top = 192
+offset_right = 1280
+offset_bottom = 576
+color = Color(0.169, 0.106, 0.290, 0.22)
+mouse_filter = 2
+
+[node name="Sol" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Paves" type="TileMapLayer" parent="Sol"]
+scale = Vector2(4, 4)
+tile_set = ExtResource("1")
+tile_map_data = PackedByteArray(0, 0, 0, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 1, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 2, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 3, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 4, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 5, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 6, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 7, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 8, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 9, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 10, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 11, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 12, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 13, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 14, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 15, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 16, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 17, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 18, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 19, 0, 9, 0, 0, 0, 9, 0, 4, 0, 0, 0, 0, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 1, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 2, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 3, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 4, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 5, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 6, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 7, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 8, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 9, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 10, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 11, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 12, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 13, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 14, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 15, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 16, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 17, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 18, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 19, 0, 10, 0, 0, 0, 8, 0, 16, 0, 0, 0, 0, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 1, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 2, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 3, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 4, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 5, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 6, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 7, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 8, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 9, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 10, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 11, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 12, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 13, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 14, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 15, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 16, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 17, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 18, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0, 19, 0, 11, 0, 0, 0, 8, 0, 16, 0, 0, 0)
+
+[node name="Ligne0" type="ColorRect" parent="Sol"]
+offset_left = 40
+offset_top = 668
+offset_right = 160
+offset_bottom = 680
+color = Color(0.631, 0.616, 0.800, 1.0)
+mouse_filter = 2
+
+[node name="Ligne320" type="ColorRect" parent="Sol"]
+offset_left = 360
+offset_top = 668
+offset_right = 480
+offset_bottom = 680
+color = Color(0.631, 0.616, 0.800, 1.0)
+mouse_filter = 2
+
+[node name="Ligne640" type="ColorRect" parent="Sol"]
+offset_left = 680
+offset_top = 668
+offset_right = 800
+offset_bottom = 680
+color = Color(0.631, 0.616, 0.800, 1.0)
+mouse_filter = 2
+
+[node name="Ligne960" type="ColorRect" parent="Sol"]
+offset_left = 1000
+offset_top = 668
+offset_right = 1120
+offset_bottom = 680
+color = Color(0.631, 0.616, 0.800, 1.0)
+mouse_filter = 2

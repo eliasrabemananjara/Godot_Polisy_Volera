@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/lieux/decor_ruelle.tscn" id="2"]
+[ext_resource type="Resource" path="res://assets/sprites/bob_frames.tres" id="3"]
+[ext_resource type="Resource" path="res://assets/sprites/police_frames.tres" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="5"]
+
+[node name="Ruelles" type="Node2D"]
+script = ExtResource("1")
+titre = "Les ruelles"
+musique = "Poursuite"
+son_arrivee = "sirene"
+dialogue_arrivee = "debut_fuite"
+minijeu_nom = "fuite"
+minijeu_auto = true
+minijeu_scene = "res://scenes/minijeux/grande_fuite.tscn"
+scene_apres_victoire = "res://scenes/lieux/cachette.tscn"
+
+[node name="Decor" parent="." instance=ExtResource("2")]
+
+[node name="Bob" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("3")
+animation = &"repos_gauche"
+autoplay = "repos_gauche"
+position = Vector2(420, 536)
+scale = Vector2(5, 5)
+
+[node name="Police" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("4")
+animation = &"repos_droite"
+autoplay = "repos_droite"
+position = Vector2(110, 536)
+scale = Vector2(5, 5)
+
+[node name="Police2" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("4")
+animation = &"repos_droite"
+autoplay = "repos_droite"
+position = Vector2(190, 536)
+scale = Vector2(5, 5)
+
+[node name="Hud" parent="." instance=ExtResource("5")]
