@@ -1,0 +1,44 @@
+[gd_resource type="Theme" format=3 uid="uid://dat587dc7hx4n"]
+
+[ext_resource type="Texture2D" uid="uid://dx8uiy3raaqtd" path="res://assets/sprites/ui_bouton.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cfroobj6wj7sr" path="res://assets/sprites/ui_bouton_survol.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c7ieq5e4ux2dq" path="res://assets/sprites/ui_bouton_appui.png" id="3"]
+[ext_resource type="FontFile" uid="uid://cbbfra43bqcnb" path="res://assets/fonts/PixelifySans.ttf" id="4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3"]
+texture = ExtResource("3")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2"]
+texture = ExtResource("2")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1"]
+texture = ExtResource("1")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[resource]
+default_font = ExtResource("4")
+default_font_size = 24
+Button/colors/font_color = Color(0.122, 0.161, 0.216, 1)
+Button/colors/font_disabled_color = Color(0.122, 0.161, 0.216, 1)
+Button/colors/font_focus_color = Color(0.122, 0.161, 0.216, 1)
+Button/colors/font_hover_color = Color(0.122, 0.161, 0.216, 1)
+Button/colors/font_hover_pressed_color = Color(0.122, 0.161, 0.216, 1)
+Button/colors/font_pressed_color = Color(0.122, 0.161, 0.216, 1)
+Button/styles/disabled = SubResource("StyleBoxTexture_3")
+Button/styles/focus = SubResource("StyleBoxEmpty_4")
+Button/styles/hover = SubResource("StyleBoxTexture_2")
+Button/styles/normal = SubResource("StyleBoxTexture_1")
+Button/styles/pressed = SubResource("StyleBoxTexture_3")
