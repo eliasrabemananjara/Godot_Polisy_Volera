@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://daadl3inx61cg"]
+
+[ext_resource type="Script" uid="uid://gbpte6u0bdnn" path="res://scripts/joueur.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cuxjdelgw18ki" path="res://assets/sprites/halo.png" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://c7wu58r5xvcwb" path="res://assets/sprites/bob_frames.tres" id="3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 24.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2"]
+radius = 90.0
+
+[node name="Joueur" type="CharacterBody2D" unique_id=324291222]
+script = ExtResource("1")
+
+[node name="Ombre" type="Sprite2D" parent="." unique_id=1615245685]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, 38)
+scale = Vector2(3.2, 1.2)
+texture = ExtResource("2")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=626240328]
+scale = Vector2(5, 5)
+sprite_frames = ExtResource("3")
+animation = &"marche_bas"
+autoplay = "repos_bas"
+frame_progress = 0.45350644
+
+[node name="Forme" type="CollisionShape2D" parent="." unique_id=1712388599]
+shape = SubResource("CircleShape2D_1")
+
+[node name="ZoneInteraction" type="Area2D" parent="." unique_id=787687167]
+
+[node name="Forme" type="CollisionShape2D" parent="ZoneInteraction" unique_id=1823680438]
+shape = SubResource("CircleShape2D_2")
