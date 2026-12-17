@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://ca8ivqex3u8x3"]
+
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dhcwihq3mbfe3" path="res://scenes/lieux/decor_banque.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/objets/sortie.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/personnages/booby.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/personnages/joueur.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(60, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(60, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(1280, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(1280, 230)
+
+[node name="Banque" type="Node2D" unique_id=1341811959]
+script = ExtResource("1")
+titre = "La banque"
+dialogue_arrivee = "intro_jeu"
+minijeu_nom = "banque"
+minijeu_scene = "res://scenes/minijeux/remplis_le_sac.tscn"
+dialogue_pnj = "intro_banque"
+dialogue_victoire = "fin_banque"
+
+[node name="Decor" parent="." unique_id=1029386128 instance=ExtResource("2")]
+
+[node name="Murs" type="StaticBody2D" parent="." unique_id=2095429788]
+
+[node name="Mur0" type="CollisionShape2D" parent="Murs" unique_id=1243045460]
+position = Vector2(-30, 360)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Mur1" type="CollisionShape2D" parent="Murs" unique_id=1049830248]
+position = Vector2(1310, 360)
+shape = SubResource("RectangleShape2D_2")
+
+[node name="Mur2" type="CollisionShape2D" parent="Murs" unique_id=1145219740]
+position = Vector2(640, 750)
+shape = SubResource("RectangleShape2D_3")
+
+[node name="Mur3" type="CollisionShape2D" parent="Murs" unique_id=1445818425]
+position = Vector2(640, 115)
+shape = SubResource("RectangleShape2D_4")
+
+[node name="Sortie" parent="." unique_id=877960390 instance=ExtResource("3")]
+position = Vector2(1215, 420)
+destination = "res://scenes/lieux/rue.tscn"
+libelle = "La rue"
+drapeau_requis = "minijeu_banque_reussi"
+message_bloque = "Pas avant d'avoir rempli le sac !"
+
+[node name="Pnj" parent="." unique_id=1727253995 instance=ExtResource("4")]
+position = Vector2(820, 370)
+
+[node name="Joueur" parent="." unique_id=1057589638 instance=ExtResource("5")]
+position = Vector2(360, 560)
+
+[node name="Hud" parent="." unique_id=327903174 instance=ExtResource("6")]
