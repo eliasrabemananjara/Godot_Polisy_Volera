@@ -15,13 +15,16 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Projet Exploration"
+run/main_scene="uid://dw8pivj4cifbp"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [autoload]
 
 GameState="*res://scripts/game_state.gd"
-Transition="*res://scripts/transition.gd"
-Dialogue="*res://scripts/dialogue.gd"
+Son="*res://scenes/ui/sons.tscn"
+Transition="*res://scenes/ui/transition.tscn"
+Dialogue="*res://scenes/ui/boite_dialogue.tscn"
+
 
 [display]
 
@@ -29,7 +32,12 @@ window/size/viewport_width=1280
 window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 
+[gui]
+
+theme/custom="res://assets/theme.tres"
+
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0

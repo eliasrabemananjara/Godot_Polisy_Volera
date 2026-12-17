@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797497308
+::res://::1797500006
 LISEZMOI.md::TextFile::-1::1797191063::0::1::::<><><>0<>0<><>::
 ::res://assets/::1797493348
 theme.tres::Theme::7200367354903848571::1797487231::0::1::::<><><>0<>0<><>::uid://dx8uiy3raaqtd::::res://assets/sprites/ui_bouton.png<>uid://cfroobj6wj7sr::::res://assets/sprites/ui_bouton_survol.png<>uid://c7ieq5e4ux2dq::::res://assets/sprites/ui_bouton_appui.png<>uid://cbbfra43bqcnb::::res://assets/fonts/PixelifySans.ttf
@@ -60,7 +60,9 @@ ville.png::CompressedTexture2D::9053272311889259516::1797493348::1797493733::1::
 ville.tres::TileSet::13600347460154319::1797493733::0::1::::<><><>0<>0<><>::uid://d18qcps1uhmem::::res://assets/tiles/ville.png
 ::res://dialogues/::1797492553
 dialogues.json::JSON::-1::1797492553::0::1::::<><><>0<>0<><>::
-::res://scenes/::1797491894
+::res://scenes/::1797497539
+fin.tscn::PackedScene::8497841637115880681::1797497539::0::1::::<><><>0<>0<><>::uid://ekr32o1o2oga::::res://scripts/menu.gd<>res://scenes/lieux/decor_cachette.tscn<>uid://c7wu58r5xvcwb::::res://assets/sprites/bob_frames.tres
+titre.tscn::PackedScene::8772467236456937349::1797497539::0::1::::<><><>0<>0<><>::uid://ekr32o1o2oga::::res://scripts/menu.gd<>uid://cmhpyrcaujiun::::res://scenes/lieux/decor_rue.tscn<>uid://c7wu58r5xvcwb::::res://assets/sprites/bob_frames.tres<>uid://cml3kpg3kvvm3::::res://assets/sprites/booby_frames.tres<>uid://c3rrn0d8i68ey::::res://assets/sprites/sac.png
 ::res://scenes/lieux/::1797494864
 banque.tscn::PackedScene::4841489918520386414::1797427220::0::1::::<><><>0<>0<><>::uid://diee2iq7d7s6v::::res://scripts/lieu.gd<>uid://dhcwihq3mbfe3::::res://scenes/lieux/decor_banque.tscn<>res://scenes/objets/sortie.tscn<>res://scenes/personnages/booby.tscn<>res://scenes/personnages/joueur.tscn<>res://scenes/ui/hud.tscn
 cachette.tscn::PackedScene::-1::1797421058::0::1::::<><><>0<>0<><>::res://scripts/lieu.gd<>res://scenes/lieux/decor_cachette.tscn<>res://assets/sprites/bob_frames.tres<>res://scenes/ui/hud.tscn
