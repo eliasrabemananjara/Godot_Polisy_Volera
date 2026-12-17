@@ -1,0 +1,95 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/bob.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/booby.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/police.png" id="3"]
+[ext_resource type="Script" path="res://scripts/dialogue.gd" id="4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_creme.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_cadre.png" id="6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1"]
+atlas = ExtResource("1")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2"]
+atlas = ExtResource("2")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3"]
+atlas = ExtResource("3")
+region = Rect2(16, 0, 16, 16)
+
+[node name="Dialogue" type="CanvasLayer"]
+layer = 50
+script = ExtResource("4")
+portraits = Dictionary[String, Texture2D]({"Bob": SubResource("AtlasTexture_1"), "Booby": SubResource("AtlasTexture_2"), "Police": SubResource("AtlasTexture_3")})
+
+[node name="Racine" type="Control" parent="."]
+offset_left = 0
+offset_top = 0
+offset_right = 1280
+offset_bottom = 720
+mouse_filter = 2
+
+[node name="Boite" type="NinePatchRect" parent="Racine"]
+offset_left = 140
+offset_top = 500
+offset_right = 1140
+offset_bottom = 700
+texture = ExtResource("5")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+mouse_filter = 2
+
+[node name="Cadre" type="NinePatchRect" parent="Racine"]
+offset_left = 165
+offset_top = 525
+offset_right = 315
+offset_bottom = 675
+texture = ExtResource("6")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+mouse_filter = 2
+
+[node name="Portrait" type="TextureRect" parent="Racine"]
+offset_left = 176
+offset_top = 532
+offset_right = 304
+offset_bottom = 660
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Nom" type="Label" parent="Racine"]
+offset_left = 340
+offset_top = 516
+offset_right = 840
+offset_bottom = 552
+text = "Nom"
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0.902, 0.224, 0.275, 1.0)
+
+[node name="Texte" type="Label" parent="Racine"]
+offset_left = 340
+offset_top = 560
+offset_right = 1110
+offset_bottom = 670
+text = "Texte"
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(0.122, 0.161, 0.216, 1.0)
+autowrap_mode = 3
+
+[node name="Suite" type="Label" parent="Racine"]
+offset_left = 900
+offset_top = 660
+offset_right = 1110
+offset_bottom = 688
+text = "E / clic  >>"
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.165, 0.616, 0.361, 1.0)
+horizontal_alignment = 1
+vertical_alignment = 1

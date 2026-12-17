@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cspb0x1y6c2iq"]
+
+[ext_resource type="Script" uid="uid://75kiijh3yi2s" path="res://scripts/consigne.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://beunwqrsosaxt" path="res://assets/sprites/ui_creme.png" id="2"]
+
+[node name="Consigne" type="CanvasLayer" unique_id=837495059]
+layer = 15
+script = ExtResource("1")
+
+[node name="Voile" type="ColorRect" parent="." unique_id=1438469334]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.122, 0.161, 0.216, 0.6)
+
+[node name="Panneau" type="NinePatchRect" parent="." unique_id=163820914]
+offset_left = 240.0
+offset_top = 170.0
+offset_right = 1040.0
+offset_bottom = 550.0
+texture = ExtResource("2")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Titre" type="Label" parent="Panneau" unique_id=710796084]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 24.0
+offset_right = 780.0
+offset_bottom = 94.0
+theme_override_colors/font_color = Color(0.902, 0.224, 0.275, 1)
+theme_override_font_sizes/font_size = 56
+text = "Lalao kely"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Texte" type="Label" parent="Panneau" unique_id=273590680]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 110.0
+offset_right = 740.0
+offset_bottom = 250.0
+theme_override_colors/font_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_font_sizes/font_size = 32
+text = "Toro-hevitra"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Jouer" type="Button" parent="Panneau" unique_id=686296316]
+layout_mode = 0
+offset_left = 270.0
+offset_top = 270.0
+offset_right = 530.0
+offset_bottom = 350.0
+theme_override_font_sizes/font_size = 34
+text = "Hilalao!"

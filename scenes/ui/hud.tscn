@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cxk323fx4t4vh"]
+
+[ext_resource type="Script" uid="uid://nldtcsydlu2n" path="res://scripts/hud.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://beunwqrsosaxt" path="res://assets/sprites/ui_creme.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c7aoyf4p1miba" path="res://assets/sprites/ui_cadre.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dwd16l05qdb7l" path="res://assets/sprites/pistolet.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cuxjdelgw18ki" path="res://assets/sprites/halo.png" id="5"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1345944430]
+layer = 10
+script = ExtResource("1")
+
+[node name="Titre" type="NinePatchRect" parent="." unique_id=269134482]
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 376.0
+offset_bottom = 72.0
+texture = ExtResource("2")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Texte" type="Label" parent="Titre" unique_id=1123886350]
+layout_mode = 0
+offset_right = 360.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_font_sizes/font_size = 30
+text = "Toerana"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Inventaire" type="NinePatchRect" parent="." unique_id=1153209570]
+offset_left = 1168.0
+offset_top = 22.0
+offset_right = 1258.0
+offset_bottom = 106.0
+texture = ExtResource("3")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Icone" type="TextureRect" parent="Inventaire" unique_id=790401200]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 14.0
+offset_right = 81.0
+offset_bottom = 70.0
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ObjetObtenu" type="Node2D" parent="." unique_id=1020823907]
+visible = false
+
+[node name="Halo" type="Sprite2D" parent="ObjetObtenu" unique_id=962200350]
+scale = Vector2(10, 10)
+texture = ExtResource("5")
+
+[node name="Sprite" type="Sprite2D" parent="ObjetObtenu" unique_id=793823900]
+scale = Vector2(9, 9)
+texture = ExtResource("4")
