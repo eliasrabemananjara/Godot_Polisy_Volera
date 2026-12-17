@@ -1,0 +1,68 @@
+{
+  "intro_jeu": {
+	"nom": "Bob",
+	"lignes": [
+	  "Oay le… vide be zany boatin-drakitrako zany le. Tsy misy tsony na de hividianana biscuit ary !",
+	  "Eto am tanana, otrany manam-bola daoly ny olana akotrany bandy.",
+      "Misy hevitra ah le : handeha hangalatra ! Ra Booby miandry ahy io am banque, aleo vonjena eo lery."
+	]
+  },
+  "intro_banque": {
+	"nom": "Booby",
+	"lignes": [
+	  "kiii, Bob ! Zay vo elah vo tonga le. Zah efa natahotra hoe tsy ho aby lah",
+	  "Efa misokatra ny coffre, le gardien efa lasa natory any.",
+	  "Tandremo : ao amle coffre, misy taratasy tsy izy. Ny vola ihany alaina",
+	  "Sady raiso ty: basy rano. Efa charger, mampidi-doza io a...ho an'ny volo",
+      "Vonona a? Fenoy ny sakosy, zah hanaramaso ny manodidina."
+	],
+	"donne_objet": "pistolet_eau"
+  },
+  "fin_banque": {
+	"nom": "Booby",
+	"lignes": [
+	  "Oeeee, feno le sakosy! Ary mahay zavatra lesy elah ty",
+	  "Oay le.. Henonlah ve zany, sirene zany le, tonga ny police",
+      "Hitsoka avy eo am varavarakely ah, matoky anlah a zay."
+	]
+  },
+  "police_rue": {
+	"nom": "Police",
+	"lignes": [
+	  "EEEEE! Elah io, inona ny ao anatin'iny sakosy iny?",
+	  "Hotrany misy zavatra tsy milamina izy zany. Tena misy vola be iny. Andraso hoe",
+	  "...zay vo fatako, tena le vola tany am banque iny",
+      "Aiza ee, sambory iny! Tandremo fa otrany manana basy lery a!"
+	]
+  },
+  "fin_rue": {
+	"nom": "Bob",
+	"lignes": [
+	  "Oee! Lena daoly ny police! Elaela io vo maina",
+      "Go rapida amzay, amin'io elakelan-trano io. Io ny lalana akaiky makany amle fiafenana"
+	]
+  },
+  "debut_fuite": {
+	"nom": "Police",
+	"lignes": [
+	  "Iny eee, iny mkrosy anelan-kelan-trano iny",
+      "Mijanona elah! Lena ko ny vatako de lasa tsy de en forme ah"
+	]
+  },
+  "fin_cachette": {
+	"nom": "Bob",
+	"lignes": [
+	  "Zay ahay... mihidy ny trano. Tsisy pra tsony ety akaiky ety.",
+	  "Tena marina le tenin'i Booby! Tena mafy zah",
+      "Dem a, mikaly mlay ndray aloha! Eny e, raha tadidiko ny nametrahako ilay sakosy"
+	],
+	"pose_drapeau": "fin_atteinte"
+  },
+  "echec_minijeu": {
+	"nom": "Bob",
+	"lignes": [
+	  "Kiii... Tena tsy vitako le izy le",
+      "Fa tsy mila miabandonne zany fa mamerina fona na impiry na impiry"
+	]
+  }
+}
