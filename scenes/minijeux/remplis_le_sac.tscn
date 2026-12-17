@@ -1,0 +1,123 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/minijeu_tri.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/lieux/decor_banque.tscn" id="2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_cadre.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/sac.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/poubelle.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objets/billet.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/objets/faux_journal.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/objets/faux_liste.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/objets/faux_dessin.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/ui/barre_minijeu.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/ui/consigne.tscn" id="11"]
+
+[node name="RemplisLeSac" type="Node2D"]
+script = ExtResource("1")
+nom_minijeu = "banque"
+
+[node name="Decor" parent="." instance=ExtResource("2")]
+
+[node name="Table" type="NinePatchRect" parent="."]
+offset_left = 290
+offset_top = 250
+offset_right = 990
+offset_bottom = 700
+texture = ExtResource("3")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+mouse_filter = 2
+
+[node name="Sac" type="Sprite2D" parent="."]
+texture = ExtResource("4")
+position = Vector2(145, 500)
+scale = Vector2(7, 7)
+
+[node name="Poubelle" type="Sprite2D" parent="."]
+texture = ExtResource("5")
+position = Vector2(1135, 500)
+scale = Vector2(7, 7)
+
+[node name="NomSac" type="Label" parent="."]
+offset_left = 45
+offset_top = 610
+offset_right = 245
+offset_bottom = 650
+text = "SAC"
+theme_override_font_sizes/font_size = 34
+theme_override_colors/font_color = Color(1.000, 1.000, 1.000, 1.0)
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_outline_color = Color(0.122, 0.161, 0.216, 1.0)
+theme_override_constants/outline_size = 8
+
+[node name="NomPoubelle" type="Label" parent="."]
+offset_left = 1005
+offset_top = 610
+offset_right = 1265
+offset_bottom = 650
+text = "POUBELLE"
+theme_override_font_sizes/font_size = 34
+theme_override_colors/font_color = Color(1.000, 1.000, 1.000, 1.0)
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_outline_color = Color(0.122, 0.161, 0.216, 1.0)
+theme_override_constants/outline_size = 8
+
+[node name="Objets" type="Node2D" parent="."]
+
+[node name="Billet0" parent="Objets" instance=ExtResource("6")]
+position = Vector2(380, 320)
+
+[node name="Billet1" parent="Objets" instance=ExtResource("6")]
+position = Vector2(524, 420)
+
+[node name="Billet2" parent="Objets" instance=ExtResource("6")]
+position = Vector2(640, 520)
+
+[node name="Billet3" parent="Objets" instance=ExtResource("6")]
+position = Vector2(784, 620)
+
+[node name="Billet4" parent="Objets" instance=ExtResource("6")]
+position = Vector2(900, 320)
+
+[node name="Billet5" parent="Objets" instance=ExtResource("6")]
+position = Vector2(394, 420)
+
+[node name="Billet6" parent="Objets" instance=ExtResource("6")]
+position = Vector2(510, 520)
+
+[node name="Billet7" parent="Objets" instance=ExtResource("6")]
+position = Vector2(654, 620)
+
+[node name="Billet8" parent="Objets" instance=ExtResource("6")]
+position = Vector2(770, 320)
+
+[node name="Billet9" parent="Objets" instance=ExtResource("6")]
+position = Vector2(914, 420)
+
+[node name="FauxJournal10" parent="Objets" instance=ExtResource("7")]
+position = Vector2(380, 520)
+
+[node name="FauxListe11" parent="Objets" instance=ExtResource("8")]
+position = Vector2(524, 620)
+
+[node name="FauxDessin12" parent="Objets" instance=ExtResource("9")]
+position = Vector2(640, 320)
+
+[node name="FauxJournal13" parent="Objets" instance=ExtResource("7")]
+position = Vector2(784, 420)
+
+[node name="FauxListe14" parent="Objets" instance=ExtResource("8")]
+position = Vector2(900, 520)
+
+[node name="FauxDessin15" parent="Objets" instance=ExtResource("9")]
+position = Vector2(394, 620)
+
+[node name="Infos" parent="." instance=ExtResource("10")]
+
+[node name="Consigne" parent="." instance=ExtResource("11")]
+titre = "Remplis le sac"
+texte = "Glisse les billets dans le sac et les faux papiers à la poubelle !"
