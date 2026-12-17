@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/objet_tri.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/faux_journal.png" id="2"]
+
+[node name="FauxJournal" type="Node2D"]
+script = ExtResource("1")
+est_billet = false
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2")
+position = Vector2(0, 0)
+scale = Vector2(5, 5)

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c50jjxdx40x1g"]
+
+[ext_resource type="Script" uid="uid://778si005w5le" path="res://scripts/clignoter.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cuxjdelgw18ki" path="res://assets/sprites/halo.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dja1jtsw1utyn" path="res://assets/sprites/gyrophare.png" id="3"]
+
+[node name="Gyrophare" type="Node2D" unique_id=1288967681]
+script = ExtResource("1")
+
+[node name="Halo" type="Sprite2D" parent="." unique_id=483487000]
+scale = Vector2(4, 4)
+texture = ExtResource("2")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=467435113]
+scale = Vector2(4, 4)
+texture = ExtResource("3")

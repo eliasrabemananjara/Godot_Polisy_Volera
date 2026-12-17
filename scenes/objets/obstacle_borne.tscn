@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://chbu8um6x1mkr"]
+
+[ext_resource type="Texture2D" uid="uid://d18qcps1uhmem" path="res://assets/tiles/ville.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1"]
+atlas = ExtResource("1")
+region = Rect2(128, 160, 16, 16)
+
+[node name="Borne" type="Node2D" unique_id=753249228]
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=10956876]
+position = Vector2(0, -32)
+scale = Vector2(4, 4)
+texture = SubResource("AtlasTexture_1")

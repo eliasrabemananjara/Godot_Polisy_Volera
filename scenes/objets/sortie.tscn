@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cmkjm8tcv4dgn"]
+
+[ext_resource type="Script" uid="uid://bd5bh7isatm30" path="res://scripts/sortie.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(110, 150)
+
+[node name="Sortie" type="Area2D" unique_id=130137190]
+script = ExtResource("1")
+
+[node name="Forme" type="CollisionShape2D" parent="." unique_id=123051101]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Fleche" type="Node2D" parent="." unique_id=895111962]
+
+[node name="Forme" type="Polygon2D" parent="Fleche" unique_id=806969944]
+color = Color(1, 0.788, 0.235, 1)
+polygon = PackedVector2Array(-30, -14, 6, -14, 6, -30, 40, 0, 6, 30, 6, 14, -30, 14)
+
+[node name="Contour" type="Line2D" parent="Fleche" unique_id=1371786333]
+points = PackedVector2Array(-30, -14, 6, -14, 6, -30, 40, 0, 6, 30, 6, 14, -30, 14)
+closed = true
+width = 5.0
+default_color = Color(0.122, 0.161, 0.216, 1)
+
+[node name="Libelle" type="Label" parent="." unique_id=2089900216]
+offset_left = -110.0
+offset_top = -90.0
+offset_right = 110.0
+offset_bottom = -56.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 28
+text = "Sortie"
+horizontal_alignment = 1
+vertical_alignment = 1

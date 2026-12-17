@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/goutte.png" id="1"]
+
+[node name="Goutte" type="Node2D"]
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1")
+position = Vector2(0, 0)
+scale = Vector2(3, 3)
