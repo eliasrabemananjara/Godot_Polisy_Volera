@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://2sbjtcksuwld"]
+
+[ext_resource type="Script" uid="uid://deggojb0rxehf" path="res://scripts/minijeu_fuite.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/objets/obstacle_caisse.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/objets/obstacle_poubelle_rue.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/objets/obstacle_barriere.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://chbu8um6x1mkr" path="res://scenes/objets/obstacle_borne.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/lieux/decor_ruelle.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://d18qcps1uhmem" path="res://assets/tiles/ville.png" id="7"]
+[ext_resource type="SpriteFrames" uid="uid://djhb1d1xedhpr" path="res://assets/sprites/police_frames.tres" id="8"]
+[ext_resource type="SpriteFrames" uid="uid://c7wu58r5xvcwb" path="res://assets/sprites/bob_frames.tres" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/ui/barre_minijeu.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/ui/consigne.tscn" id="11"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1"]
+atlas = ExtResource("7")
+region = Rect2(288, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2"]
+atlas = ExtResource("7")
+region = Rect2(208, 160, 16, 16)
+
+[node name="GrandeFuite" type="Node2D" unique_id=517296648]
+script = ExtResource("1")
+obstacles = Array[PackedScene]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5")])
+nom_minijeu = "fuite"
+musique = "Poursuite"
+
+[node name="Decor" parent="." unique_id=1998698211 instance=ExtResource("6")]
+
+[node name="Cachette" type="Node2D" parent="." unique_id=1575509048]
+position = Vector2(30000, 576)
+
+[node name="Mur" type="Sprite2D" parent="Cachette" unique_id=1462731641]
+position = Vector2(50, -96)
+scale = Vector2(12, 12)
+texture = SubResource("AtlasTexture_1")
+
+[node name="Porte" type="Sprite2D" parent="Cachette" unique_id=1623691949]
+position = Vector2(0, -64)
+scale = Vector2(8, 8)
+texture = SubResource("AtlasTexture_2")
+
+[node name="Nom" type="Label" parent="Cachette" unique_id=463458736]
+offset_left = -100.0
+offset_top = -190.0
+offset_right = 150.0
+offset_bottom = -150.0
+theme_override_colors/font_color = Color(1, 0.788, 0.235, 1)
+theme_override_colors/font_outline_color = Color(0.122, 0.161, 0.216, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "CACHETTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Obstacles" type="Node2D" parent="." unique_id=958830730]
+
+[node name="Police" type="Node2D" parent="." unique_id=1511830389]
+position = Vector2(90, 576)
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Police" unique_id=1652552765]
+position = Vector2(0, -40)
+scale = Vector2(5, 5)
+sprite_frames = ExtResource("8")
+animation = &"marche_bas"
+autoplay = "repos_droite"
+
+[node name="Bob" type="Node2D" parent="." unique_id=1124243579]
+position = Vector2(320, 576)
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Bob" unique_id=663898365]
+position = Vector2(0, -40)
+scale = Vector2(5, 5)
+sprite_frames = ExtResource("9")
+animation = &"repos_droite"
+autoplay = "repos_droite"
+
+[node name="Infos" parent="." unique_id=134518666 instance=ExtResource("10")]
+
+[node name="Consigne" parent="." unique_id=29448323 instance=ExtResource("11")]
+titre = "Fitsoahana"
+texte = "Mikross rery i Bob: kitiho ny espace na ny direction haut mampitsambikina anlery"
