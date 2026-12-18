@@ -35,7 +35,7 @@ Si Godot propose de convertir le projet vers une version plus récente, acceptez
 
 | Script | Rôle |
 |---|---|
-| `game_state.gd` (autoload GameState) | Mémoire du jeu : drapeaux, objets, résultats des minijeux, touches |
+| `game_state.gd` (autoload GameState) | Mémoire du jeu : drapeaux, objets, résultats des minijeux, touches, sauvegarde automatique (`user://sauvegarde.json`) |
 | `dialogue.gd` (autoload Dialogue) | Boîte de dialogue, lecture de `dialogues.json` |
 | `transition.gd` (autoload Transition) | Changement de scène avec fondu |
 | `lieu.gd` | Script commun à tous les lieux (murs, arrivée, minijeu, barre d'information) |

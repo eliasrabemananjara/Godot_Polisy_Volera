@@ -25,6 +25,7 @@ extends Node2D
 func _ready() -> void:
 	Son.musique(musique)
 	$Hud.definir_titre(titre)
+	_placer_joueur_reprise()
 	var pnj := get_node_or_null("Pnj")
 	if pnj:
 		pnj.active.connect(_parler)
@@ -32,6 +33,16 @@ func _ready() -> void:
 		if GameState.a_drapeau("vu_" + dialogue_victoire):
 			pnj.queue_free()
 	_sequence_arrivee()
+
+
+## Après « Continuer », le joueur reprend à la position sauvegardée.
+func _placer_joueur_reprise() -> void:
+	if GameState.position_reprise == null:
+		return
+	var joueur := get_node_or_null("Joueur") as Node2D
+	if joueur:
+		joueur.position = GameState.position_reprise
+	GameState.position_reprise = null
 
 
 func _sequence_arrivee() -> void:
