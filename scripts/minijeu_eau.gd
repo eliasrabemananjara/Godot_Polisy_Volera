@@ -3,6 +3,7 @@ extends Minijeu
 
 const POLICIER := preload("res://scenes/personnages/policier.tscn")
 const GOUTTE := preload("res://scenes/objets/goutte.tscn")
+const LUMIERE_PERSONNAGE := preload("res://scenes/objets/lumiere_personnage.tscn")
 
 @export var objectif := 15
 @export var duree := 60.0
@@ -49,6 +50,12 @@ func _process(delta: float) -> void:
 func _apparaitre() -> void:
 	var policier := POLICIER.instantiate()
 	policier.position = Vector2(1340, randf_range(230, 650))
+	if $Obscurite.actif:
+		var lumiere := LUMIERE_PERSONNAGE.instantiate() as PointLight2D
+		lumiere.color = Color(0.5, 0.7, 1.0, 1.0)
+		lumiere.energy = 1.8
+		lumiere.texture_scale = 6.0
+		policier.add_child(lumiere)
 	$Policiers.add_child(policier)
 
 
@@ -63,9 +70,10 @@ func _tirer(cible: Vector2) -> void:
 	_recharge = 0.25
 	Son.jouer("tir")
 	var goutte := GOUTTE.instantiate()
-	goutte.position = $Pistolet.position
-	goutte.rotation = goutte.position.angle_to_point(cible) + PI / 2
-	add_child(goutte)
+	var depart: Vector2 = get_viewport().get_canvas_transform() * $Pistolet.global_position
+	goutte.position = depart
+	goutte.rotation = depart.angle_to_point(cible) + PI / 2
+	$Projectiles.add_child(goutte)
 	var vol := create_tween()
 	vol.tween_property(goutte, "position", cible, 0.12)
 	vol.tween_callback(goutte.queue_free)
