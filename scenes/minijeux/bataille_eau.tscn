@@ -6,12 +6,16 @@
 [ext_resource type="Texture2D" uid="uid://dwd16l05qdb7l" path="res://assets/sprites/pistolet.png" id="4"]
 [ext_resource type="PackedScene" path="res://scenes/ui/barre_minijeu.tscn" id="5"]
 [ext_resource type="PackedScene" uid="uid://cspb0x1y6c2iq" path="res://scenes/ui/consigne.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/objets/obscurite.tscn" id="7"]
 
 [node name="BatailleEau" type="Node2D" unique_id=370389430]
 script = ExtResource("1")
 nom_minijeu = "rue"
 
 [node name="Decor" parent="." unique_id=1049862903 instance=ExtResource("2")]
+
+[node name="Obscurite" parent="." instance=ExtResource("7")]
+chemin_joueur = NodePath("../Bob")
 
 [node name="Bob" type="AnimatedSprite2D" parent="." unique_id=2110908392]
 position = Vector2(130, 450)
@@ -26,6 +30,9 @@ scale = Vector2(3, 3)
 texture = ExtResource("4")
 
 [node name="Policiers" type="Node2D" parent="." unique_id=603634036]
+
+[node name="Projectiles" type="CanvasLayer" parent="."]
+layer = 1
 
 [node name="Infos" parent="." unique_id=357799889 instance=ExtResource("5")]
 

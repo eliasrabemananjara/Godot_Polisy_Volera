@@ -11,6 +11,11 @@
 [ext_resource type="SpriteFrames" uid="uid://c7wu58r5xvcwb" path="res://assets/sprites/bob_frames.tres" id="9"]
 [ext_resource type="PackedScene" path="res://scenes/ui/barre_minijeu.tscn" id="10"]
 [ext_resource type="PackedScene" uid="uid://cspb0x1y6c2iq" path="res://scenes/ui/consigne.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/objets/obscurite.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/objets/lumiere_personnage.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://fgb0qul7oxu3" path="res://assets/sprites/voiture_police.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://dja1jtsw1utyn" path="res://assets/sprites/gyrophare.png" id="15"]
+[ext_resource type="Script" path="res://scripts/gyrophares_minijeu.gd" id="16"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1"]
 atlas = ExtResource("7")
@@ -27,6 +32,9 @@ nom_minijeu = "fuite"
 musique = "Poursuite"
 
 [node name="Decor" parent="." unique_id=1998698211 instance=ExtResource("6")]
+
+[node name="Obscurite" parent="." instance=ExtResource("12")]
+chemin_joueur = NodePath("../Bob/Sprite")
 
 [node name="Cachette" type="Node2D" parent="." unique_id=1575509048]
 position = Vector2(30000, 576)
@@ -56,6 +64,33 @@ vertical_alignment = 1
 
 [node name="Obstacles" type="Node2D" parent="." unique_id=958830730]
 
+[node name="VoiturePolice" type="Sprite2D" parent="."]
+position = Vector2(70, 600)
+scale = Vector2(3, 3)
+texture = ExtResource("14")
+z_index = -1
+
+[node name="Gyrophare" type="Node2D" parent="."]
+position = Vector2(70, 552)
+script = ExtResource("16")
+z_index = -1
+
+[node name="Sprite" type="Sprite2D" parent="Gyrophare"]
+scale = Vector2(4, 4)
+texture = ExtResource("15")
+
+[node name="Rouge" parent="Gyrophare" instance=ExtResource("13")]
+position = Vector2(-10, 0)
+color = Color(1, 0.12, 0.12, 1)
+energy = 2.2
+texture_scale = 4.5
+
+[node name="Bleu" parent="Gyrophare" instance=ExtResource("13")]
+position = Vector2(10, 0)
+color = Color(0.2, 0.45, 1, 1)
+energy = 0.08
+texture_scale = 4.5
+
 [node name="Police" type="Node2D" parent="." unique_id=1511830389]
 position = Vector2(90, 576)
 
@@ -65,6 +100,12 @@ scale = Vector2(5, 5)
 sprite_frames = ExtResource("8")
 animation = &"marche_bas"
 autoplay = "repos_droite"
+
+[node name="Lumiere" parent="Police" instance=ExtResource("13")]
+position = Vector2(0, -40)
+color = Color(0.5, 0.7, 1, 1)
+energy = 1.8
+texture_scale = 6.0
 
 [node name="Bob" type="Node2D" parent="." unique_id=1124243579]
 position = Vector2(320, 576)
