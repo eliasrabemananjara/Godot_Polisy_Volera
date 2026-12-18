@@ -32,10 +32,10 @@ func _ready() -> void:
 		_quitter.pressed.connect(get_tree().quit)
 
 	_confirmation = ConfirmationDialog.new()
-	_confirmation.title = "Nouvelle partie"
-	_confirmation.dialog_text = "Une sauvegarde existe déjà. La remplacer par une nouvelle partie ?"
-	_confirmation.ok_button_text = "Oui, recommencer"
-	_confirmation.cancel_button_text = "Non"
+	_confirmation.title = "Lalao vaovao"
+	_confirmation.dialog_text = "Efa misy lalao tsy vita ao zany. Tinao haverina mintsy ve le lalao ?"
+	_confirmation.ok_button_text = "Eny, avereno"
+	_confirmation.cancel_button_text = "Tsia"
 	_confirmation.confirmed.connect(_commencer_nouvelle_partie)
 	add_child(_confirmation)
 
