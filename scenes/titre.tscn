@@ -57,7 +57,7 @@ text = "PolisyVolera"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Continuer" type="Button" parent="Interface"]
+[node name="Continuer" type="Button" parent="Interface" unique_id=1637025881]
 visible = false
 layout_mode = 0
 offset_left = 490.0
@@ -65,7 +65,7 @@ offset_top = 360.0
 offset_right = 790.0
 offset_bottom = 440.0
 theme_override_font_sizes/font_size = 34
-text = "Continuer"
+text = "Hanohy lalao"
 
 [node name="Jouer" type="Button" parent="Interface" unique_id=1983908394]
 layout_mode = 0
@@ -74,7 +74,7 @@ offset_top = 450.0
 offset_right = 790.0
 offset_bottom = 530.0
 theme_override_font_sizes/font_size = 34
-text = "Nouvelle partie"
+text = "Hilalao vaovao"
 
 [node name="Quitter" type="Button" parent="Interface" unique_id=78716921]
 layout_mode = 0
