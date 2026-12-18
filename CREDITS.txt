@@ -1,0 +1,25 @@
+PolisyVolera
+
+Tuiles et décors (assets/tiles/ville.png)
+  « RPG Urban Pack » de Kenney (kenney.nl), licence CC0.
+
+Personnages (assets/sprites/bob.png, booby.png, police.png, voiture_police.png)
+  Retouches des sprites du « RPG Urban Pack » de Kenney (CC0).
+
+Objets et interface (billets, faux papiers, sac, poubelle, pistolet à eau,
+coffre, colonnes, boutons, etc.)
+  Pixel art créé pour le jeu avec un script, avec l'aide d'une IA (Claude).
+
+Sons
+  Packs Kenney « Interface Sounds », « Impact Sounds », « RPG Audio »
+  et « Music Jingles » (CC0).
+  splash, tir, saut, alarme, sirène : synthétisés pour le jeu (IA).
+
+Musiques (ville.ogg, poursuite.ogg)
+  Compositions chiptune synthétisées pour le jeu (telecharger).
+
+Police d'écriture
+  « Pixelify Sans », SIL Open Font License 1.1 (assets/fonts/OFL.txt).
+
+Base du projet
+  Projet de départ « jeu d'exploration » du cours.
